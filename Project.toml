@@ -1,0 +1,7 @@
+name = "TimesTen"
+uuid = "7b5e3f3d-346a-47ac-9830-3ec6c85b25bc"
+authors = ["Florian Fi"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.11"
