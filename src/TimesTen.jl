@@ -1,5 +1,9 @@
 module TimesTen
 
-# Write your package code here.
+function timesTen( x ) 
+    return x*10
+end
+
+export timesTen
 
 end
