@@ -14,6 +14,7 @@ makedocs(;
     ),
     pages=[
         "Home" => "index.md",
+        "Florians page" => "florian_page.md",
     ],
 )
 
